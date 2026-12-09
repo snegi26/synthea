@@ -19,7 +19,7 @@
         "region"
       ],
       "rows_removed": 0,
-      "run_id": "20261208T172254Z-make",
+      "run_id": "20261209T172753Z-make",
       "threshold": 5
     },
     "tables": {
@@ -163,7 +163,7 @@
   },
   "load": {
     "bundles": 1126,
-    "load_seconds_this_run": 659.9,
+    "load_seconds_this_run": 505.2,
     "mismatched_types": 0,
     "resources_expected": 932161,
     "resources_on_server": 932161,
@@ -172,45 +172,45 @@
   "ml": {
     "models": {
       "hist_gradient_boosting": {
-        "auprc": 0.158413310221226,
-        "auroc": 0.7214285714285714,
-        "brier": 0.07082809934994456
+        "auprc": 0.2735517057064371,
+        "auroc": 0.811023622047244,
+        "brier": 0.058041067229428346
       },
       "lace_index": {
-        "auprc": 0.12855417647707718,
-        "auroc": 0.6595238095238095,
-        "brier": 0.06820628410972451
+        "auprc": 0.12308412669296674,
+        "auroc": 0.679352580927384,
+        "brier": 0.06541434827792027
       },
       "logistic_regression": {
-        "auprc": 0.24569210897846358,
-        "auroc": 0.8507936507936509,
-        "brier": 0.06294158281453639
+        "auprc": 0.23755516236775606,
+        "auroc": 0.825896762904637,
+        "brier": 0.056188857091512306
       }
     },
     "split": {
-      "cutoff_discharge_ts_shifted": "2023-12-10 21:15:30.600000",
+      "cutoff_discharge_ts_shifted": "2023-11-19 11:24:40.200000",
       "method": "temporal holdout on discharge date + patient-disjoint",
       "test_episodes": 136,
       "test_fraction": 0.2,
-      "test_patients": 104,
-      "test_positives": 10,
-      "train_episodes": 419,
-      "train_episodes_dropped_patient_overlap": 122,
-      "train_patients": 226,
-      "train_positives": 35
+      "test_patients": 108,
+      "test_positives": 9,
+      "train_episodes": 444,
+      "train_episodes_dropped_patient_overlap": 97,
+      "train_patients": 222,
+      "train_positives": 49
     }
   },
   "rdf": {
     "patients": 50,
     "queries": {
-      "q1_diabetes_hba1c_over_7": 15,
-      "q2_encounters_by_class": 164,
+      "q1_diabetes_hba1c_over_7": 16,
+      "q2_encounters_by_class": 163,
       "q3_medication_for_condition": 40,
       "q4_top_conditions": 20,
       "q5_systolic_over_140": 22
     },
-    "resources": 104003,
-    "triples": 4928879
+    "resources": 101020,
+    "triples": 4785596
   },
   "transform": {
     "dq": {

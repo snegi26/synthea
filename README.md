@@ -73,7 +73,7 @@ Each milestone also runs on its own: `make generate`, `make load`, `make transfo
 
 Run on 1124 Synthea records (Ontario); 932161 resources loaded into HAPI, 0 resource types differing from the source bundles (`reports/load_reconciliation.csv`). Full report: `reports/index.html`.
 
-### SPARQL example (50 de-identified patients, 4928879 triples)
+### SPARQL example (50 de-identified patients, 4785596 triples)
 
 ```sparql
 # Patients with a SNOMED CT type 2 diabetes condition (44054006) and an HbA1c (LOINC 4548-4) above 7 %.
@@ -98,25 +98,25 @@ GROUP BY ?patient
 ORDER BY ?patient
 ```
 
-Output (first 5 of 15 rows):
+Output (first 5 of 16 rows):
 
 | patient | max_hba1c | high_results |
 |---|---|---|
-| `065a4bc5216b7ded3b4cb50dc7e4ed52` | 7.03 | 8 |
-| `0a385801c0f55a605c8ee6139370dfe4` | 7.54 | 3 |
-| `2c7da6b20a5f7778edf17a5f36f9ddc9` | 7.54 | 1 |
-| `3c4c9ca208957d7480ebc8aa280f5fe0` | 8.07 | 14 |
-| `3f211632740f7ac4baebd0c27954a686` | 7.22 | 2 |
+| `09944f691e38306df649a823e605d271` | 7.54 | 1 |
+| `47d6f902cda07ccedebea34588204867` | 8.07 | 14 |
+| `48ff1ac23e49c9f0295cdc71aee5c9fa` | 7.45 | 8 |
+| `5ca13ae5764d608cc65a7f86d5189c23` | 7.56 | 1 |
+| `5ef2ec9ca98334c4e27ab0bc9b77253d` | 7.53 | 3 |
 
 ### 30-day readmission (synthetic data; see the model card for limitations)
 
-Test set: 136 episodes, 10 readmissions (temporal, patient-disjoint).
+Test set: 136 episodes, 9 readmissions (temporal, patient-disjoint).
 
 | Model | AUROC (95% CI) | AUPRC | Brier |
 |---|---|---|---|
-| hist_gradient_boosting | 0.721 (0.529-0.873) | 0.158 | 0.071 |
-| lace_index | 0.660 (0.488-0.802) | 0.129 | 0.068 |
-| logistic_regression | 0.851 (0.747-0.931) | 0.246 | 0.063 |
+| hist_gradient_boosting | 0.811 (0.616-0.951) | 0.274 | 0.058 |
+| lace_index | 0.679 (0.510-0.846) | 0.123 | 0.065 |
+| logistic_regression | 0.826 (0.684-0.936) | 0.238 | 0.056 |
 <!-- results:end -->
 
 ## Configuration
